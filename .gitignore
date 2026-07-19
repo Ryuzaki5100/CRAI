@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+.env
+venv/
+.venv/
+data/embeddings/index_cache/
+*.index
+*.pkl
+card_cache.json
+.DS_Store
